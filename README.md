@@ -10,15 +10,26 @@ Streamlit-приложение для генерации списка покуп
 - Mock-режим для тестирования без API
 - Обработка ошибок без traceback
 
+
+
 ## Структура проекта
 shopping-list-app/
+
 ├── streamlit_app.py # UI приложения
+
 ├── llm.py # Обработчик API (GigaChat + Mock)
+
 ├── prompts.py # Шаблоны промптов
+
 ├── config.py # Конфигурация и сообщения
+
 ├── requirements.txt # Зависимости
+
 ├── .env.example # Шаблон переменных окружения
+
 └── README.md
+
+
 
 ## Установка
 
