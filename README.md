@@ -24,7 +24,7 @@ shopping-list-app/
 
 ### 1. Клонируйте репозиторий
 ```bash
-git clone <repository-url>
+git clone https://github.com/DEE666MON/PY_shopping_list_app
 cd shopping-list-app
 ```
 
